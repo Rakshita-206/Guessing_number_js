@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+#wrapper {
+    background: #ffffff;
+    padding: 40px;
+    width: 400px;
+    max-width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+form {
+    margin-top: 20px;
+}
+
+.guessField {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.guessField:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+.guessSubmit {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.guessSubmit:hover {
+    background: #5a67d8;
+}
+
+.resultParas {
+    margin-top: 20px;
+}
+
+.guesses {
+    font-weight: bold;
+    color: #667eea;
+}
+
+.lastResult {
+    font-weight: bold;
+    color: #e53e3e;
+}
+
+.lowOrHi {
+    margin-top: 10px;
+    font-weight: bold;
+}
